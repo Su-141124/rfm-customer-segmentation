@@ -4,7 +4,7 @@
 
 ![Dashboard](dashboard/screenshots/page1.png)
 
-**In short:** I scored 4,324 customers of an online gift shop on recency, frequency and spend and grouped them into six segments. A small group (19 percent of customers) brings in 64 percent of revenue, so each segment gets a different action. I also found and fixed a cancelled bulk order that inflated revenue by 447K.
+**In short:** I scored 4,324 customers of an online gift shop on recency, frequency and spend and grouped them into six segments. A small group (19% of customers) brings in 64% of revenue, so each segment gets a different action. I also found and fixed a cancelled bulk order that inflated revenue by 447K.
 
 **Tools:** Python (pandas), SQLite, Power BI
 
@@ -15,8 +15,8 @@ I framed this as a marketing question for an online gift shop that sends the sam
 ## What I found
 
 - Every customer is scored from 1 to 5 on recency, frequency and spend. The six segments are defined by recency and frequency. Spend is used to size and profile each group.
-- The 814 Champions are 19 percent of customers but bring in 64 percent of revenue.
-- The 1,343 Lost or Hibernating customers are 31 percent of customers but only 7.6 percent of revenue.
+- The 814 Champions are 19% of customers but bring in 64% of revenue.
+- The 1,343 Lost or Hibernating customers are 31% of customers but only 7.6% of revenue.
 - The 387 At Risk customers spend close to Loyal customers but have not ordered for about four months. They are the group worth rescuing.
 
 ## What I would do

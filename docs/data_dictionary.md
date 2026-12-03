@@ -2,7 +2,7 @@ Data dictionary
 
 
 
-\*transactions\_clean.csv has one row for each product on an invoice. The columns are InvoiceNo, StockCode, Description, Quantity, InvoiceDate, UnitPrice, CustomerID and Country, all from the original file, plus Revenue, which I added as Quantity times UnitPrice.
+\*transactions\_clean.csv has one row for each product on an invoice. The columns are InvoiceNo, StockCode, Description, Quantity, InvoiceDate, UnitPrice, CustomerID and Country, all from the original file, plus Revenue, which I added as Quantity times UnitPrice. This file is not included in the repository because of its size. It is created by running notebooks/01\_clean.py and then notebooks/02\_fix\_orders.py with the word apply, and the later scripts read it.
 
 
 

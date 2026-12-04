@@ -25,7 +25,7 @@ Protect Champions with early access and no discounts, send At Risk customers a w
 
 If the campaigns work as I assume, the value is about 336K pounds, with a range of 165K to 507K. These success rates are my own assumptions, not results, and each campaign should be tested against a group that receives nothing.
 
-Most of the 336K comes from Champions (115K) and Loyal customers (132K), which together are 73 percent of it, so it is the optimistic end. At Risk is valued conservatively at 12.6K, which is one extra order per recovered customer. I treat 336K as an illustrative size, not a forecast.
+Most of the 336K comes from Champions (115K) and Loyal customers (132K), which together are 73% of it, so it is the optimistic end. At Risk is valued conservatively at 12.6K, which is one extra order per recovered customer. I treat 336K as an illustrative size, not a forecast.
 
 ## One problem I caught
 
